@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tienda — La Otra Prenda</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="img/logoropa2.png" alt="La Otra Prenda logo" class="logo">
+        <span>La Otra Prenda</span>
+      </a>
+      <nav class="main-nav" aria-label="Menú principal">
+        <a href="index.html">Inicio</a>
+        <a href="tienda.html" class="active">Tienda</a>
+        <a href="about.html">Quiénes somos</a>
+        <a href="como-funciona.html">Cómo funciona</a>
+        <a href="comunidad.html">Comunidad</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="blog.html">nuestro blog</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn small" href="#cart">Carrito</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="store-controls">
+      <div class="controls-row">
+        <div class="filter">
+          <label for="category">Categoría</label>
+          <select id="category">
+            <option value="all">Todas</option>
+            <option value="mujer">Mujer</option>
+            <option value="hombre">Hombre</option>
+            <option value="unisex">Unisex</option>
+          </select>
+        </div>
+        <div class="search">
+          <label for="search">Buscar</label>
+          <input id="search" placeholder="ej. chaqueta vintage">
+        </div>
+        <div class="sort">
+          <label for="sort">Ordenar</label>
+          <select id="sort">
+            <option value="featured">Destacados</option>
+            <option value="new">Últimos</option>
+            <option value="price-asc">Precio ↑</option>
+            <option value="price-desc">Precio ↓</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <section class="product-grid" id="product-grid" aria-live="polite">
+      <!-- Productos renderizados por JS -->
+    </section>
+
+    <div class="center">
+      <button id="load-more" class="btn ghost">Cargar más</button>
+    </div>
+  </main>
+
+  <!-- Modal de producto -->
+  <div id="product-modal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="modal-title">
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Cerrar">×</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><h4>La Otra Prenda</h4><p>Tienda física en Lima</p></div>
+      <div><h4>Enlaces</h4><ul><li><a href="index.html">Inicio</a></li><li><a href="como-funciona.html">Cómo funciona</a></li></ul></div>
+      <div><h4>Contacto</h4><p>contacto@laotraprenda.pe</p></div>
+    </div>
+    <div class="footer-bar"><small>© <span id="year2"></span> La Otra Prenda</small></div>
+  </footer>
+
+  <script src="app.js"></script>
+  <script>
+    document.getElementById('year2').textContent = new Date().getFullYear();
+    initStorePage();
+  </script>
+</body>
+</html>

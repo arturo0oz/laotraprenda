@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Blog | La Otra Prenda</title>
+  <link rel="stylesheet" href="blog.css" />
+  <link rel="icon" href="img/logoropa2.png" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="img/logoropa2.png" alt="La Otra Prenda logo" class="logo">
+        <span>La Otra Prenda</span>
+      </a>
+      <nav class="main-nav" aria-label="Menú principal">
+        <a href="index.html">Inicio</a>
+        <a href="tienda.html">Tienda</a>
+        <a href="about.html">Quiénes somos</a>
+        <a href="como-funciona.html">Cómo funciona</a>
+        <a href="comunidad.html">Comunidad</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="blog.html" class="active">Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-blog">
+      <div class="container">
+        <h1>Blog — Moda Circular y Digital</h1>
+        <p>Reflexiones, tendencias y noticias sobre sostenibilidad, estilo y tecnología.</p>
+      </div>
+    </section>
+
+    <section class="blog-posts container">
+      <article>
+        <img src="img/sostenible.jpg" alt="Moda sostenible">
+        <h2>La historia detrás de “La Otra Prenda”</h2>
+        <p>
+          “La Otra Prenda” nace con la visión de promover una moda sostenible, accesible y transparente. 
+          Somos una tienda física y online especializada en ropa circular: prendas recicladas, vintage y ecológicas.
+        </p>
+      </article>
+
+      <article>
+        <img src="img/tecnologiasoste.jpg" alt="Etiqueta digital QR">
+        <h2>Tecnología y sostenibilidad</h2>
+        <p>
+          Implementamos etiquetas digitales QR/NFC con identidad única en cada prenda. 
+          Así puedes conocer su historia, materiales y trazabilidad. 
+          La innovación y el estilo se combinan para transformar la moda peruana.
+        </p>
+      </article>
+
+      <article>
+        <img src="img/comunidadsostenible.jpg" alt="Comunidad sostenible">
+        <h2>Comunidad y estilo consciente</h2>
+        <p>
+          Participamos en ferias y eventos de moda sostenible en todo el Perú. 
+          Nuestra comunidad promueve el consumo responsable y celebra la creatividad en la moda circular.
+        </p>
+      </article>
+    </section>
+
+    <section class="contacto container">
+      <h2>Contáctanos</h2>
+      <p>¿Tienes preguntas o deseas colaborar? Escríbenos aquí:</p>
+
+      <form class="contact-form" method="POST" action="https://formsubmit.co/estu71337491@institutobolivar.edu.pe" >
+        <input type="text" name="nombre" placeholder="Tu nombre" required>
+        <input type="email" name="email" placeholder="Tu correo" required>
+        <textarea name="mensaje" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
+        <button type="submit">Enviar mensaje</button>
+
+        <!-- Opciones ocultas -->
+        <input type="hidden" name="_next" value="http://localhost:8000/gracias.html">
+        <input type="hidden" name="_captcha" value="false">
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>La Otra Prenda</h4>
+        <p>Moda circular y sostenible en Lima, Perú.</p>
+      </div>
+      <div>
+        <h4>Síguenos</h4>
+        <ul>
+          <li><a href="#">Instagram: @laotraprenda</a></li>
+          <li><a href="#">TikTok: @laotraprenda.pe</a></li>
+          <li><a href="#">Facebook: La Otra Prenda</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bar">
+      <small>© <span id="year"></span> La Otra Prenda — Todos los derechos reservados</small>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

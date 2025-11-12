@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Comunidad — La Otra Prenda</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="img/logoropa2.png" alt="logo" class="logo"><span>La Otra Prenda</span></a>
+      <nav class="main-nav"><a href="index.html">Inicio</a><a href="tienda.html">Tienda</a><a href="about.html">Quiénes somos</a><a href="como-funciona.html">Cómo funciona</a><a href="comunidad.html" class="active">Comunidad</a><a href="contacto.html">Contacto</a></nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Comunidad</h1>
+
+    <section class="events">
+      <h2>Eventos y ferias</h2>
+      <ul id="events-list">
+        <li><strong>Feria Circular - Barranco</strong> — 15 Nov 2025 — Plaza Central</li>
+        <li><strong>Intercambio Vintage</strong> — 05 Dic 2025 — Centro Cultural</li>
+      </ul>
+    </section>
+
+    <section class="forum">
+      <h2>Foro de la comunidad</h2>
+      <p>Publica un tema (demo):</p>
+      <form id="forum-form">
+        <input id="forum-title" placeholder="Título" required>
+        <textarea id="forum-body" rows="4" placeholder="Tu mensaje" required></textarea>
+        <button class="btn" type="submit">Publicar</button>
+      </form>
+
+      <div id="forum-posts" class="forum-posts">
+        <!-- posts añadidos por JS -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-grid"><div><h4>Contacto</h4></div></div><div class="footer-bar"><small>© <span id="year5"></span> La Otra Prenda</small></div></footer>
+  <script src="app.js"></script>
+  <script>
+    document.getElementById('year5').textContent = new Date().getFullYear();
+    initCommunity();
+  </script>
+</body>
+</html>
